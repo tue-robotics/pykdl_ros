@@ -17,6 +17,7 @@ setup(
         ),
         (package_share.as_posix(), ["package.xml"]),
     ],
+    python_requires=">=3.8",
     install_requires=["setuptools"],
     zip_safe=True,
     maintainer="Matthijs van der Burgh",
